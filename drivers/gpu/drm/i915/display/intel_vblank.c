@@ -15,6 +15,7 @@
 #include "intel_display_regs.h"
 #include "intel_display_types.h"
 #include "intel_display_utils.h"
+#include "intel_uncore.h"
 #include "intel_vblank.h"
 #include "intel_vrr.h"
 
